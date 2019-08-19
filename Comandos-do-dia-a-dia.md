@@ -12,6 +12,20 @@ Cancelar qualquer ação que está sendo executada no terminal<br>
 Limpar a tela do terminal<br>
 -- Ctrl + L
 
+Verificar atualização do sistema<br>
+-- sudo apt-get update 
+
+Instalar instalar atualizações do sistema<br>
+-- sudo apt-get upgrade 
+
+Realizar manutenção no sistema <br>
+
+Remover programas que estão obsoletos.
+-- sudo apt-get autoremove<br>
+
+Limpar o cache do apt-get<br>
+-- sudo apt-get autoclean
+
 Ver o diretória atula <br>
 -- pwd 
 
