@@ -66,7 +66,7 @@ Obs:<br>
 **Reiniciar o linux imediatamente**<br>
 -- reboot
 
-**MANIPULANDO DIRETÓRIOS**
+**NAVEGAR ENTRE DIRETÓRIOS**
 
 - **Criar um diretório**<br>
 -- mkdir [nome do diretório]
