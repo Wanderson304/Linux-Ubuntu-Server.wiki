@@ -1,5 +1,17 @@
 **Comandos do dia a dia**
 
+Cancelar qualquer ação que está sendo executada no terminal<br>
+-- Ctrl + C
+
+Limpar a tela do terminal<br>
+-- Ctrl + L
+
+Instalar um aplicativo ou pacote<br>
+-- sudo apt-get install [Nome do software]
+
+Remover um aplicativo ou pacote<br>
+-- sudo apt-get remove [Nome do software]<br>
+
 Ver o diretória atula <br>
 -- pwd 
 
