@@ -121,7 +121,7 @@ Começa com l É um link<br>
 **Exibe o status de um serviço**<br>
 -- systemctl status [ssh].service
 
-**Verificar se um serviço está iniciando junto com o servidor.<br>
+**Verificar se um serviço está iniciando junto com o servidor**<br>
 -- systemctl is-enabled [ssh].service
 
 **Parar um serviço**<br>
@@ -143,7 +143,7 @@ Começa com l É um link<br>
 **Ver detalhes de um serviço**<br>
 -- systemctl cat [ssh].service
 
-CONFIGURAÇÕES DE REDES<br>
+**CONFIGURAÇÕES DE REDES**<br>
 
 - **Exibir configurações da placa de rede**<br>
 -- lspci
@@ -171,7 +171,7 @@ CONFIGURAÇÕES DE REDES<br>
 - **Abrir a pasta**<br>
 -- cd /etc/network
 
-- ** Exibir os arquivos dentro da pasta network**<br>
+- **Exibir os arquivos dentro da pasta network**<br>
 -- ls
 
 - **Realizar backup do arquivo de rede interfaces**<br>
