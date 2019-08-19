@@ -20,11 +20,14 @@ Instalar instalar atualizações do sistema<br>
 
 Realizar manutenção no sistema <br>
 
-Remover programas que estão obsoletos.
+- Remover programas que estão obsoletos<br>
 -- sudo apt-get autoremove<br>
 
-Limpar o cache do apt-get<br>
+- Limpar o cache do apt-get<br>
 -- sudo apt-get autoclean
+
+- Reparar pacotes quebrados<br>
+-- sudo apt-get install -f
 
 Ver o diretória atula <br>
 -- pwd 
