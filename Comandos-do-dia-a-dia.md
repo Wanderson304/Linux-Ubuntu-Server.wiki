@@ -51,13 +51,13 @@
 - **Desliga após alguns segundos**<br>
 -- halt 
 
-- **Deliga na hora**<br>
+- **Deligar na hora**<br>
 -- shutdown -h now
 
-- **delisga após 1 minuto**<br>
+- **Desligar após 1 minuto**<br>
 -- shutdown -h 1 
 
-**Reinicia o linux imediatamente**<br>
+**Reiniciar o linux imediatamente**<br>
 -- reboot
 
 **MANIPULANDO DIRETÓRIOS**
@@ -80,7 +80,8 @@
 **Exibir os tipos de arquivos, se arquivo, se pasta se link**<br>
 -- ls -l
 
-**Dica
+**Dica**<br>
+
 Começa com - É arquivo<br>
 Começa com d É diretório<br>
 Começa com l É um link<br>
