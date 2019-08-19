@@ -106,8 +106,6 @@ Começa com l É um link<br>
 - **Verificar o tempo de carregamento do sistema**<br>
 -- systemd-analyze
 
-**Gerenciamento de carregamento do Linux**
-
 - **Verificar tempo de carregamento de cada processo do sistema**<br>
 -- systemd-analyze blame
 
