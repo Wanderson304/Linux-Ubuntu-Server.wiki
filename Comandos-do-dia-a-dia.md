@@ -83,7 +83,7 @@ Obs:<br>
 - **Exibir o histórico dos ultimos 1000 comandos digitados**<br>
 -- history
 
-**Exibir os tipos de arquivos, se arquivo, se pasta se link**<br>
+- **Exibir os tipos de arquivos, se arquivo, se pasta se link**<br>
 -- ls -l
 
 **Dica**<br>
