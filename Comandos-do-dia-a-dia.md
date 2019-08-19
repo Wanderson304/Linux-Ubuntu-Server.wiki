@@ -98,10 +98,12 @@ Começa com l É um link<br>
 - **Copiar arquivo**<br>
 -- cp [Nome do arquivo desejado] [Nome da cópia do arquivo]<br>
 
+**Gerenciamento de carregamento do Linux**
 
-systemd (Gerenciamento de carregamento do Linux)<br>
+- **Gerenciamento de carregamento do Linux**<br>
+-- systemd
 
-Verificar o tempo de carregamento do sistema<br>
+- **Verificar o tempo de carregamento do sistema**<br>
 -- systemd-analyze
 
 **Gerenciamento de carregamento do Linux**
