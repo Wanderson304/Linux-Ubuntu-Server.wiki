@@ -199,6 +199,11 @@ Começa com l É um link<br>
 - **Abrir o arquivo resolv.conf**<br>
 -- vi /etc/resolv.conf
 
+**USUARIOS**
+
+- **Trocar usuário do terminal**<br>
+-- su [nome_do_usuario] (Logo abaixo digitar a senha)<br>
+
 
 
 
