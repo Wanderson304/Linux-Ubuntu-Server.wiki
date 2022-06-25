@@ -1,7 +1,7 @@
 **Automação**
 
 [Doc Crontab I](https://man7.org/linux/man-pages/man5/crontab.5.html)  <br>
-[Crontab – Quick Reference(https://www.adminschoice.com/crontab-quick-reference)  <br>
+[Crontab – Quick Reference](https://www.adminschoice.com/crontab-quick-reference)  <br>
 [Cron Expressions](https://docs.oracle.com/cd/E12058_01/doc/doc.1014/e12030/cron_expressions.htm#)  <br>
 
 [CRONTAB - AGENDAR TAREFAS NO LINUX!](https://www.youtube.com/watch?v=Qf5SPjHzvyw) <br>
