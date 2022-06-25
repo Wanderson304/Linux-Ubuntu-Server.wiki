@@ -9,6 +9,8 @@
 [EU DUVIDO VOCÊ AGENDAR UM JOB DE PRIMEIRA NO CRONTAB! (Desafiado!)](https://www.youtube.com/watch?v=jVM8Y97dLik) <br>
 [CRONTAB: Como agendar Tarefas no Linux](https://www.youtube.com/watch?v=fuL4Zx7GZFY) <br>
 
+Associado a [Shell-Script](https://github.com/Wanderson304/Shell-Script/wiki/1.0-Treinamentos) <br>
+
 **Outros**
 
 [Como criar rotinas no Kubernetes com Job e CronJob](https://www.youtube.com/watch?v=FzVVdKgFJNA) <br>
