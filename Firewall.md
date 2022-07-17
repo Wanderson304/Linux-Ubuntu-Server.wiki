@@ -2,3 +2,4 @@
 
 [Como configurar um Firewall com o UFW no Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-18-04-pt) <br>
 [Como Configurar um Firewall com o UFW no Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-20-04-pt) <br>
+[Como Configurar um Firewall no Ubuntu 18.04 com UFW](https://www.hostinger.com.br/tutoriais/firewall-ubuntu-ufw) <br>
