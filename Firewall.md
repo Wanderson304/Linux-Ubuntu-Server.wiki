@@ -6,4 +6,6 @@
 
 **Outros**
 
-**LIberar entrada/acesso no servidor**: ufw default deny incoming <br>
+[Como listar e excluir regras de firewall do Iptables](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules) <br>
+
+LIberar entrada/acesso no servidor : ufw default deny incoming <br>
