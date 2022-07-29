@@ -9,6 +9,7 @@
 
 **Outros**
 
+[Como abrir/permitir porta de firewall de entrada no Ubuntu 22.04 Jammy Jellyfish](https://linuxconfig.org/how-to-open-allow-incoming-firewall-port-on-ubuntu-22-04-jammy-jellyfish) <br>
 [Como listar e excluir regras de firewall do Iptables](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules) <br>
 
 LIberar entrada/acesso no servidor : ufw default deny incoming <br>
