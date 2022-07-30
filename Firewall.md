@@ -9,6 +9,7 @@
 
 **Outros**
 
+[How to Allow IP Address in Ubuntu Firewall](https://www.configserverfirewall.com/ufw-ubuntu-firewall/ufw-allow-ip-address-ubuntu-firewall/) <br>
 [Como abrir/permitir porta de firewall de entrada no Ubuntu 22.04 Jammy Jellyfish](https://linuxconfig.org/how-to-open-allow-incoming-firewall-port-on-ubuntu-22-04-jammy-jellyfish) <br>
 [Como listar e excluir regras de firewall do Iptables](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules) <br>
 
