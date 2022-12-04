@@ -4,6 +4,7 @@
 
 [Limpando inodes, cache de disco e File System no Linux COMPARTILHE!
 [VINÍCIUS VIEIRA]](https://imasters.com.br/perfil/viniciussejalivre-org) <br>
+[Como adicionar espaço de swap no Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-20-04-pt) <br>
 
 **Outros**
 
