@@ -44,11 +44,9 @@ no meu caso ficou assim:
 
 resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv
 
-Agora teste as ações que estavafazendoe veja se ainda recebe o erro de falta de espaço:
+Agora teste as ações que estava fazendoe veja se ainda recebe o erro de falta de espaço:
 
-Fonte e créditoda solução:
-
-https://unix.stackexchange.com/questions/504658/no-space-left-on-device-when-extracting-tar-archive
+**Fonte:** ["No space left on device" when extracting tar archive](https://unix.stackexchange.com/questions/504658/no-space-left-on-device-when-extracting-tar-archive) <br>
 
 
 
