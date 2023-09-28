@@ -14,3 +14,5 @@ Associado a [Shell-Script](https://github.com/Wanderson304/Shell-Script/wiki/1.0
 **Outros**
 
 [Como criar rotinas no Kubernetes com Job e CronJob](https://www.youtube.com/watch?v=FzVVdKgFJNA) <br>
+[Cron Job: Guia completo para automatizar tarefas](https://www.hostgator.com.br/blog/cron-job-guia-completo-para-automatizar-tarefas/) <br>
+[Como gerenciar um trabalho Cron](https://suporte.hostgator.com.br/hc/pt-br/articles/115000570554-Como-gerenciar-um-trabalho-Cron) <br>
