@@ -8,8 +8,10 @@
 
 [**Configure o IP estático do Ubuntu 20.04 e do Ubuntu Server 20.04**](https://smartworldclub.net/11703340-configure-static-ip-ubuntu-20-04-and-ubuntu-server-20-04) - [[TOP]]<br>
 [Como configurar IP fixo no Ubuntu Linux através do Netplan?](https://tecnobyte.com.br/124613637/Linux/Como-configurar-IP-fixo-no-Ubuntu-Linux-atraves-do-Netplan) <br>
+[Como monitorar logs de autenticação do sistema no Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-monitor-system-authentication-logs-on-ubuntu) <br>
+[Logs do Ubuntu: Como verificar e configurar arquivos de log](https://sematext.com/blog/ubuntu-logs/) <br>
 
-*8COmandos**
+**Comandos**
 
 **Filtrar porta espéfica:** netstat -an | grep :80
 
