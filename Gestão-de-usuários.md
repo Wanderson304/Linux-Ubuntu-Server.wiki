@@ -7,3 +7,4 @@
 **Outros**
 
 [Ativando a conta root no Ubuntu](https://www.vivaolinux.com.br/dica/Ativando-a-conta-root-no-Ubuntu#google_vignette) <br>
+[How to add and remove users on Ubuntu 22.04](https://monovm.com/blog/add-users-on-Ubuntu/) - [[TOP]] <br>
